@@ -1,0 +1,15 @@
+print("=== CALCULATOR ===")
+a = input("Pehla Number: ")
+b = input("Dusra Number: ")
+print("Jawab:", a + b)
+print("")
+code = input("Secret Code: ")
+if code == "999":
+    print("")
+    print("SOS ON HO GAYA!")
+    print("Ghabrao Mat!")
+    name = input("Naam Likho: ")
+    jagah = input("Kahan Ho? ")
+    print("HELP! Mera Naam " + name + " Hai, Main " + jagah + " Par Hun, Madad Karo!")
+else:
+    print("Bye! Calculator Band!")
