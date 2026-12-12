@@ -121,3 +121,17 @@ else j.innerText = "🤖 Ror, iska jawab mujhe abhi nahi pata! Thora aasan lafzo
 }
 </script>
 <!-- END -->
+<!-- REAL ANSWER TOOL -->
+<div style="background:white; padding:20px; border-radius:15px; margin:20px;">
+<h2>🧠 REAL ANSWER - Jo Bhi Pucho!</h2>
+<input id="sawal2" type="text" placeholder="Kuch bhi pucho..." style="width:100%; padding:12px; border-radius:10px; border:2px solid #ddd;">
+<br><br>
+<button onclick="realJawab()" style="width:100%; padding:12px; background:#0082FF; color:white; border:none; border-radius:10px; font-size:18px; font-weight:bold;">REAL JAWAB PAO</button>
+</div>
+<script>
+function realJawab(){
+let q = document.getElementById('sawal2').value;
+if(q==""){ alert("Pehle sawal likho ror!"); return; }
+window.open("https://www.google.com/search?q=" + q, "_blank");
+}
+</script>
