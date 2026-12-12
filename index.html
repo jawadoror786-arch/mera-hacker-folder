@@ -1,18 +1,33 @@
-<html>
-<head><title>Mr Jawad - Protector</title></head>
-<body style="background:black;color:white;text-align:center;font-family:Arial">
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr Jawad - Swat Cyber King</title>
+<style>
+body{background:#0a0a0a;color:white;font-family:Arial;text-align:center;padding:15px}
+h1{color:#00ff00;font-size:26px} h2{color:yellow}
+.box{background:#1a1a1a;border:2px solid #00ff00;border-radius:15px;padding:15px;margin:15px 0}
+input{width:90%;padding:12px;border-radius:10px;border:none;margin:5px;font-size:16px}
+button{background:#00ff00;color:black;padding:12px 20px;border:none;border-radius:10px;font-weight:bold;font-size:16px;margin:5px;cursor:pointer}
+.red{background:red;color:white} .yellow{background:yellow}
+.result{background:#000;border:1px solid yellow;padding:10px;border-radius:10px;margin-top:10px;text-align:left;white-space:pre-wrap}
+a{color:#00ff00}
+</style>
+</head>
+<body>
 <h1>👑 Mr Jawad - Swat Cyber Security King</h1>
-<h3>Larkiyon Ko Bachane Wala</h3>
-<hr>
-<h2>UNKNOWN NUMBER PATA KARO</h2>
-<input id="num" placeholder="Unknown Number Likho" style="padding:10px;font-size:18px">
-<br><br>
-<button onclick="check()" style="padding:10px 20px;background:green;color:white;font-size:18px">PATA KARO</button>
-<p id="result" style="font-size:18px;color:yellow"></p>
-<script>
-function check(){
-let n=document.getElementById("num").value;
-document.getElementById("result").innerHTML="Number: "+n+"<br>1. Is Ko Truecaller Me Dekho<br>2. WhatsApp Par DP Dekho<br>3. Google Par Search Karo<br><br>Daro Mat! Pehle Pata Karo Wo Kon Hai!";
-}
-</script>
-<hr
+<p>💖 Larkiyon Ko Bachane Wala 💖</p>
+<p>GitHub: jawadoror786-arch</p>
+
+<div class="box"><h2>1. UNKNOWN NUMBER PATA KARO</h2>
+<input id="num" placeholder="Number likho 0300...">
+<button onclick="checkNum()">PATA KARO</button>
+<div id="r1" class="result">Yahan result ayega...</div></div>
+
+<div class="box"><h2>2. IP TRACKER</h2>
+<input id="ip" placeholder="IP likho 39.40.1.1">
+<button onclick="checkIP()">TRACK KARO</button>
+<div id="r2" class="result">Yahan result ayega...</div></div>
+
+<div
