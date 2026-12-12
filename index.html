@@ -74,3 +74,50 @@ function myInfo(){document.getElementById('r8').innerText='Naam: Mr Jawad\nCity:
 </script>
 </body>
 </html>
+<!-- SMART ANSWER TOOL - SAB KUCH -->
+<div style="background:white; padding:20px; border-radius:15px; margin:20px;">
+<h2>🧠 SMART ANSWER TOOL - Ask Anything!</h2>
+<input id="sawal" type="text" placeholder="Kuch bhi pucho..." style="width:100%; padding:12px; border-radius:10px; border:2px solid #ddd;">
+<br><br>
+<button onclick="jawabDo()" style="width:100%; padding:12px; background:#25D366; color:white; border:none; border-radius:10px; font-size:18px; font-weight:bold;">GET ANSWER</button>
+<p id="jawab" style="font-size:18px; font-weight:bold; margin-top:15px;"></p>
+</div>
+
+<script>
+function jawabDo(){
+let s = document.getElementById('sawal').value.toLowerCase();
+let j = document.getElementById('jawab');
+
+// SCHOOL
+if(s.includes('capital') && s.includes('pakistan')) j.innerText = "✅ Islamabad!";
+else if(s.includes('capital') && s.includes('kpk')) j.innerText = "✅ Peshawar!";
+else if(s.includes('2+2')) j.innerText = "✅ 4!";
+else if(s.includes('5+5')) j.innerText = "✅ 10!";
+else if(s.includes('10+10')) j.innerText = "✅ 20!";
+else if(s.includes('100+100')) j.innerText = "✅ 200!";
+
+// ISLAM
+else if(s.includes('namaz')) j.innerText = "✅ Namaz 5 hain!";
+else if(s.includes('roza') || s.includes('ramzan')) j.innerText = "✅ Ramzan me 30 Roze hote hain!";
+else if(s.includes('quran')) j.innerText = "✅ Quran Pak Allah ki Kitab hai, 114 Surah hain!";
+else if(s.includes('kalma')) j.innerText = "✅ Kalma 6 hain!";
+
+// SCAM
+else if(s.includes('scam') || s.includes('link') || s.includes('otp') || s.includes('inaam') || s.includes('jeet')) j.innerText = "⚠️ RUKO! Ye Scam ho sakta hai! OTP aur Advance kabhi mat dena!";
+else if(s.includes('password')) j.innerText = "⚠️ Password kisi ko mat do!";
+
+// DOST / DIL
+else if(s.includes('salam') || s.includes('hello') || s.includes('hi')) j.innerText = "👋 Walaikum Salam ror! Kya haal hai?";
+else if(s.includes('udaas') || s.includes('pareshan') || s.includes('sad')) j.innerText = "❤️ Koi baat nahi ror, main hoon na! Sab theek ho jayega!";
+else if(s.includes('tum kaun') || s.includes('who are you')) j.innerText = "🤖 Main tumhara SMART ANSWER TOOL hoon!";
+
+// PAKISTAN
+else if(s.includes('peshawar')) j.innerText = "✅ Peshawar KPK ka capital hai!";
+else if(s.includes('lahore')) j.innerText = "✅ Lahore Punjab ka capital hai!";
+else if(s.includes('karachi')) j.innerText = "✅ Karachi Sindh ka capital hai!";
+else if(s.includes('quetta')) j.innerText = "✅ Quetta Balochistan ka capital hai!";
+
+else j.innerText = "🤖 Ror, iska jawab mujhe abhi nahi pata! Thora aasan lafzon me pucho!";
+}
+</script>
+<!-- END -->
