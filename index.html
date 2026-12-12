@@ -135,3 +135,26 @@ if(q==""){ alert("Pehle sawal likho ror!"); return; }
 window.open("https://www.google.com/search?q=" + q, "_blank");
 }
 </script>
+<!-- DOCTOR - SAB DAWAI TOOL -->
+<div style="background:white; padding:20px; border-radius:15px; margin:20px; border:3px solid red;">
+<h2>💊 DOCTOR - SAB DAWAI INFO!</h2>
+<input id="tablet" type="text" placeholder="Dawai ka naam likho..." style="width:100%; padding:12px; border-radius:10px; border:2px solid #ddd;">
+<br><br>
+<button onclick="tabletJawab()" style="width:100%; padding:12px; background:red; color:white; border:none; border-radius:10px; font-size:18px; font-weight:bold;">DAWAI KI INFO PAO</button>
+<p id="tabletJawab" style="font-size:17px; font-weight:bold; margin-top:15px; color:black;"></p>
+<p style="font-size:13px; color:red;">⚠️ Sirf Info hai! Dawai lene se pehle Doctor se pucho!</p>
+</div>
+
+<script>
+function tabletJawab(){
+let t = document.getElementById('tablet').value.toLowerCase();
+let j = document.getElementById('tabletJawab');
+
+if(t.includes('panadol') || t.includes('paracetamol') || t.includes('calpol')) j.innerText = "✅ PANADOL: Bukhar / Dard ke liye. 1 goli 6 ghante baad. Zyada mat khao!";
+else if(t.includes('brufen') || t.includes('ibuprofen')) j.innerText = "✅ BRUFEN: Dard / Soojan ke liye. Khana kha kar khao!";
+else if(t.includes('disprin') || t.includes('aspirin') || t.includes('loprin')) j.innerText = "✅ DISPRIN: Sar Dard / Bukhar. Pani me ghol kar piyo!";
+else if(t.includes('ponstan')) j.innerText = "✅ PONSTAN: Tez Dard ke liye. Khana kha kar khao!";
+else if(t.includes('flagyl') || t.includes('metronidazole')) j.innerText = "✅ FLAGYL: Pait Kharab / Loose Motion ke liye. Doctor se puch kar khao!";
+else if(t.includes('imodium') || t.includes('loperamide')) j.innerText = "✅ IMODIUM: Loose Motion rokne ke liye. 1 goli ke baad pani zyada piyo!";
+else if(t.includes('risek') || t.includes('omeprazole') || t.includes('omepra')) j.innerText = "✅ RISEK: Maida / Tezabiyat / Jalan ke liye. Subah nashta se pehle 1 capsule!";
+else if(t.includes('gav
